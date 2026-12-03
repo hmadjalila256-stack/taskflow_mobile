@@ -39,7 +39,7 @@ taskflow_mobile/
 ├── pubspec.yaml                      # Dépendances et configuration du projet Flutter
 └── README.md                         # Documentation du projet
 
-
+---
 
 Intégration & Relation avec le Web Service SOAP
 Construction de l'enveloppe SOAP (lib/services/soap_service.dart) :
