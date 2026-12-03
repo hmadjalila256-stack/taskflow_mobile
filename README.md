@@ -41,7 +41,7 @@ taskflow_mobile/
 
 ---
 
-Intégration & Relation avec le Web Service SOAP
+## Intégration & Relation avec le Web Service SOAP
 Construction de l'enveloppe SOAP (lib/services/soap_service.dart) :
 
 Préparation du corps de la requête au format XML (Envelope, Header, Body).
@@ -56,7 +56,9 @@ Réception de la réponse XML retournée par le serveur SOAP (GlassFish / Java) 
 
 Interface permettant d'appeler directement les méthodes du service SOAP depuis l'application et d'afficher le résultat.
 
-*** Étapes de réalisation du projet
+---
+
+ ## Étapes de réalisation du projet
 Initialisation du projet Flutter : création de l'arborescence (models, services, screens, widgets) et configuration du package http dans pubspec.yaml.
 
 Modélisation des données : implémentation de la classe Task (task.dart) avec conversion JSON (fromJson / toJson).
@@ -71,21 +73,24 @@ Conception des interfaces utilisateur (UI) : écrans d'authentification, d'accue
 
 Tests & Versioning Git / GitHub : tests sur Chrome et Android, puis publication du code sur GitHub.
 
-*** Installation et exécution
+---
+
+## Installation et exécution
 Prérequis
 Flutter SDK installé et configuré (flutter doctor).
 
 Serveurs backend actifs : API REST locale (ex. XAMPP / Apache) et serveur GlassFish hébergeant le Web Service SOAP.
 
 
-***Lancer l'application
+## Lancer l'application
 git clone https://github.com/hmadjalila256-stack/taskflow_mobile.git
 cd taskflow_mobile
 flutter pub get
 flutter run
 
+---
 
-***Technologies utilisées
+## Technologies utilisées
 Frontend Mobile : Flutter, Dart
 
 Réseau : Package http (REST / JSON et SOAP / XML)
